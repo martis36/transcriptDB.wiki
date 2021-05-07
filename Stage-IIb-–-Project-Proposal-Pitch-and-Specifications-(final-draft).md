@@ -43,4 +43,4 @@ There are several database concepts our team will need to learn in order to prop
 
 To access these, use the Documents Folder where they will be in a PDF:
 * A diagrammatic representation of the system boundary that specifies what data you will model and which queries you will implement.
-* 1-page quad chart; see: Quad_instructions_template.ppt in the Canvas files section
+* 1-page quad chart
