@@ -1,8 +1,8 @@
-For these stages, we created HTML files to work with our Flask application. These files are hosted here:
+For these stages, we created HTML files to work with our Flask application. These files are hosted:
 
-* https://github.com/TCNJ-degoodj/stage-2b-group-3/tree/main/Code- for our python files and the shell file that runs the UI  
-* https://github.com/TCNJ-degoodj/stage-v-group-3/tree/main/Code/templates - For our HTML webpages  
-* https://github.com/TCNJ-degoodj/stage-v-group-3/tree/main/Code/static - for any CSS, images, or scripts we used.  
+* [Here](https://github.com/martis36/transcriptDB/tree/main/Code)- for our python files and the shell file that runs the UI  
+* [Here](https://github.com/martis36/transcriptDB/tree/main/Code/templates) - For our HTML webpages  
+* [Here](https://github.com/martis36/transcriptDB/tree/main/Code/static) - for any CSS, images, or scripts we used.  
   
 Our final product ultimately ended up with these main pages:
 
