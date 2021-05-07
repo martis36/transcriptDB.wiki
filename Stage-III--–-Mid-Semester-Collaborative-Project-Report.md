@@ -1,1 +1,1 @@
-Go [here](https://github.com/TCNJ-degoodj/stage-2b-group-3/blob/main/CAB%20Docs/Mid-SemesterProjectPresentation.pdf) to view our Mid-Semester Collaborative Project Report PowerPoint presentation.
+Go [here](https://github.com/martis36/transcriptDB/blob/main/CAB%20Docs/Mid-SemesterProjectPresentation.pdf) to view our Mid-Semester Collaborative Project Report PowerPoint presentation.
