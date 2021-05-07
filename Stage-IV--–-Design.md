@@ -1,8 +1,10 @@
 Demonstrate that all the relations in the relational schema are normalized to Boyce–Codd normal form (BCNF).   
+  
 After reviewing it, we made some changes to our original relation schema that we submitted in Stage 3 before starting the normalization. We took out TagID and condensed some USER attributes into one that works the same way. We also realized that we could not use the primary key we had for the CAN_SUGGEST_EDITS relation so we added SuggestionID and made that the primary key. This was all done before we started testing for normalization. The relational schema we used to check for normalization is:  
-Please go [here](https://github.com/TCNJ-degoodj/stage-2b-group-3/blob/main/CAB%20Docs/Stage%20IV%20-%20Design.pdf) to view the updated relational schema.  
+Please go [here](https://github.com/martis36/transcriptDB/blob/main/CAB%20Docs/Stage%20IV%20-%20Design%20Final%20Version.pdf) to view the updated relational schema.  
 
 For each table, specify whether it is in BCNF or not, and explain why.  
+  
 AUDIO_FILE  
 -- It is in first-normal form because each column is unique and contains one element. All of the attribute values are indivisible.  
 -- It is in second-normal form because all of the non-prime attributes are fully functionally dependent on the primary key FileName  (which is the only primary key) and there are no partial dependencies. It is also fully functionally dependent on the candidate key transcript. 
@@ -39,11 +41,11 @@ CAN_SUGGEST_EDITS
 -- This is in third normal form because there are no transitive dependencies. For example {FileName, User_ID} could not determine Suggestion and so neither of them alone could either. Suggestion also could ont determine {FileName,User_ID} or either of them separately.  
 -- It is in BCNF because there are no other prime attributes, other than the primary key, because theoretically, a user could leave the same suggestion on an audio file twice or more times. As such, the only prime attribute is SuggestionID and none of the other attributes, together or apart, could determine SuggestionID for the reason stated previously. This means that there are no nontrivial functional dependencies where the left side is not a superkey.  
   
-For each table that is not in BCNF, show the complete process that normalizes it to BCNF.
-We did not need to normalize any of our tables because they were already in BCNF.
-
+For each table that is not in BCNF, show the complete process that normalizes it to BCNF.  
+* We did not need to normalize any of our tables because they were already in BCNF.
+  
 Define the different views (virtual tables) required. For each view list the data and  transaction requirements. Give a few examples of queries, in English, to illustrate.
-
+  
 Admin can: Select, Insert, Update, and Delete from any Table  
 For example, they can insert a new user into the user table, they can change the user type of a user, they can delete an audio file or update the actual audio file or transcript file, and they can select all the users they have created from the user table by selecting the tuples where their user id was the user_creator_id.  
   
@@ -79,10 +81,12 @@ We can have a view Suggest_File_Edit for the data from the tables from Can_Sugge
 CREATE VIEW Suggest_File_Edit  
 AS SELECT * FROM AUDIO_FILE AS AF * CAN_SUGGEST_EDITS AS CSE WHERE AF.FileName = CSE.FileName  
 For example, you could use this view to see all the suggestions made on files with view counts > 100 so that you can work on those first because they get the most traffic.  
-    
+  
+  
+  
 Design a complete set of SQL queries to satisfy the transaction requirements identified  in the previous stages, using the relational schema and views defined in tasks 2and 3 above.  
   
-Select Queries:   
+**Select Queries:   **
   
 SELECT * FROM Audio_File_Tag WHERE Date_Originated < 2000 AND TagName = ‘Education’  
   
@@ -136,7 +140,7 @@ Find all the users made by some other user
 SELECT User_ID FROM Creator WHERE User_Creator_ID = <user ID>;  
 SELECT * FROM Creator WHERE U.UserType = U2.UserType;  
   
-Insert Queries:  
+**Insert Queries:  **
   
 INSERT INTO TAG (school) VALUES (‘Education’);   
 /*Education is an example. You can replace the word education with any (relevant) word*/   
@@ -178,7 +182,7 @@ DELETE FROM COMMENTS WHERE FileName = <name of file>;
 DELETE FROM COMMENTS WHERE CommentID = ‘000123’;  
   
   
-Update Queries:  
+**Update Queries:**  
   
 UPDATE USER   
 SET UserType = <Admin, Moderator, General>   
