@@ -22,4 +22,4 @@ Relationships:
 * Tag DEFINES CHARACTERISTIC OF Audio_File
   * M:N
 
-Please go [here](https://github.com/TCNJ-degoodj/stage-iii-group-3/blob/main/CAB%20Docs/Stage%20III%20-%20Database%20Model-Updated-4%E2%81%841%E2%81%8421.pdf) to view our Database Model and Relational Mapping
+Please go [here](https://github.com/martis36/transcriptDB/blob/main/CAB%20Docs/Stage%20III%20-%20Database%20Model%20Edited%204_11_21.pdf) to view our Database Model and Relational Mapping
