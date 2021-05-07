@@ -1,6 +1,6 @@
 # Audio-Transcript Database Implementation
 
-Welcome to Group 3's wiki! We are working to implement an database that will be used for an Audio-Transcript application. 
+Welcome to Group 3's wiki! We have implemented an database and user interface that is used for an Audio-Transcript application. 
 
 ##  Our Objective
 The objective of our project is to create and provide a more efficient and user friendly
@@ -17,5 +17,4 @@ and make changes, like adding relevant tags, information and new files, to the s
 easily.
 
 ## Project Description
-The audio-transcript files would be sorted and arranged in a neat, elegant user friendly user interface and would be tagged or labeled with topics, names, dates, and other relevant information so they would be able to be searched for more easily, made easy through tagging the
-files with relevant information. There would be a search bar at the top of the page so users could easily search for their desired topic or a specific year. If selected, the user would be taken to a different page where they could listen to the audio file and have the option to view the transcript. When viewing the transcript, the user would see the entire transcript at once, maybe with the current part highlighted. On the main page there would be a link to the transcript for each audio file in case the user would rather only view the transcript. There would be some feature on the main page which would be a submission box for new audio files, records, or suggestions. For example, if someone found an error in the transcript or wanted to make a suggestion for improvement or a new submission to be transcribed.
+The audio-transcript files are sorted and arranged in a neat, elegant user friendly user interface. Files are tagged with topics, names, dates, and other relevant information so they are able to be searched for more easily, made easy through tagging the files with relevant information. There a search page accessible by a link in the navigation bar so users can easily search for a file based on their desired topic, year, like or view count. Users are also able to search for and make comments. If a file is selected, the user is taken to a different page where they could view the transcript. When viewing the transcript, the user would see the entire transcript at once and have the ability to like the transcript. On the transcript page there is a link to the transcript for each audio file. There a submission page for users to submit suggestions for updates, new audio files, records, or errors they have seen. For example, if someone found an error in the transcript or wanted to make a suggestion for improvement or a new submission to be transcribed. There are Admin and Moderator sign in features which take you to a page where you can insert, update and delete items from the database as well as search the full contents of the database.
